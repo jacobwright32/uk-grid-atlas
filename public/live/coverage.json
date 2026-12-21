@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T15:43:19.995Z",
+ "generatedAt": "2026-12-21T16:24:25.443Z",
  "grids": {
   "at": {
    "source": "ENTSO-E",
@@ -446,7 +446,7 @@
    "source": "ENTSO-E",
    "snapshot": true,
    "browserLive": false,
-   "generatedAt": "2026-12-21T08:00:31.359Z",
+   "generatedAt": "2026-12-21T16:16:58.066Z",
    "meteredDate": "2026-12-19",
    "meteredCarried": false,
    "perStationLive": 7,
