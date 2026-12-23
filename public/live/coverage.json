@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-23T21:06:31.105Z",
+ "generatedAt": "2026-12-23T23:11:20.047Z",
  "grids": {
   "at": {
    "source": "ENTSO-E",
@@ -86,8 +86,8 @@
    "source": "IESO",
    "snapshot": true,
    "browserLive": false,
-   "generatedAt": "2026-12-23T21:06:30.647Z",
-   "meteredDate": "2026-12-21",
+   "generatedAt": "2026-12-23T23:11:19.544Z",
+   "meteredDate": "2026-12-22",
    "meteredCarried": false,
    "perStationLive": 46,
    "intraday": true,
@@ -626,7 +626,7 @@
    "source": "ERCOT + NYISO",
    "snapshot": true,
    "browserLive": false,
-   "generatedAt": "2026-12-23T21:06:31.044Z",
+   "generatedAt": "2026-12-23T23:11:19.953Z",
    "meteredDate": "2026-12-22",
    "meteredCarried": false,
    "perStationLive": 0,
